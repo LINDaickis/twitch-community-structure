@@ -1,0 +1,19 @@
+# Never commit credentials
+.env.json
+
+# Raw data (download from LiveRec; SHA-256 in output/network/metadata.json)
+data/100k_a.csv
+
+# Large rebuildable graph files
+output/network/g1.graphml
+output/network/g2.graphml
+
+# Exploratory outputs not part of the project narrative
+output/migration/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/

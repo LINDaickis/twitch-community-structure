@@ -1,0 +1,11 @@
+metric_a,metric_b,communities,top_slots,overlap_min,overlap_max,overlap_expected,random_expected,within_community_spearman
+core,bridge,18,90,34,35,34.500000,5.753481,0.393158
+core,betweenness,18,90,28,39,32.461310,5.753481,0.650351
+betweenness,bridge,18,90,34,45,38.288690,5.753481,0.530227
+neighbors,core,18,90,33,52,41.650198,5.753481,0.859397
+neighbors,betweenness,18,90,49,65,55.106151,5.753481,0.800040
+neighbors,bridge,18,90,28,43,33.910913,5.753481,0.409363
+viewers,core,18,90,42,42,42.000000,5.753481,0.695303
+viewers,betweenness,18,90,37,49,41.523810,5.753481,0.744068
+viewers,bridge,18,90,67,68,67.500000,5.753481,0.775868
+bridge,bridge_direct,18,90,87,89,88.000000,5.753481,0.999367

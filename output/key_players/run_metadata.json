@@ -1,0 +1,64 @@
+{
+  "parameters": {
+    "weights": "cosine",
+    "top_k": 5,
+    "min_overlap_size": 20,
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20261204,
+    "removal_percents": [
+      0,
+      5,
+      10,
+      15,
+      20
+    ],
+    "random_runs": 30,
+    "random_seed": 20261202,
+    "tie_draws": 300,
+    "tie_seed": 20261203
+  },
+  "versions": {
+    "python": "3.13.12",
+    "igraph": "1.0.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "inputs_sha256": {
+    "part1/output/g1.graphml": "641177272ec0bbf7be42a439968a69f0fa8236494c49e19b168c20fe07670fc5",
+    "part1/output/nodes.csv": "822ef61cb8ccce00c6772f7541e566d69ce95dd491c7e868be11de265d703a43",
+    "part1/output/edges_flow.csv": "953dabb018fb335985adb64d8104fb26d4861ea2be3b50aff57789e36e4349b5",
+    "part2/output/communities.csv": "31dfcc02bdbeb27cd01640dc9a4dfb695e3fa115f0d170c1f8babaeaa4f7c88c",
+    "part2/output/community_profile.csv": "c0092e30a40094e6407d4e95a7412903f3fe8ac888ed4eecb48541a04759c8f2",
+    "part2/output/representative_communities.csv": "09f0c977af9a855eac39ef40c82d38abfef3a76b837d4acef5b992f544cde410",
+    "part2/output/partitions_all.csv": "878b40236ba6245429160aedf66f4afe9f52915e30577ed5dd6f38f1b5846f9d",
+    "part2/output/run_metadata.json": "15c196ab72e77139b72fef6b16dcb795d2b98dd60ccd61e4e0c9d0a3dc28d92e"
+  },
+  "raw_file_available": true,
+  "outputs_sha256": {
+    "bridge_evidence.csv": "831993c085a5c44a67096643b2e1123d51a02ed435654b03d1a14988d7448f56",
+    "bridge_window_check.csv": "48fe135ef271c7c54e727fe65ba0892a84074b660ef67f92582a1e734012c13b",
+    "bridge_windows.csv": "393b9c6cbf144401ee5f17a219ba41cb73da29e74b2b088a72511810b274aa41",
+    "case_partners.csv": "9d86b511aacf0ad99000f52e76fb5cb5495409e03e047531512025ff8625cc96",
+    "case_robustness.csv": "f35feb62e818fe53d66223d5621bbf30913fe7f12504f77a6e5ef42e193e9273",
+    "case_windows.csv": "bb33f592f412f48a22235fadf059cff74c8e26e872c9db6832fc746244080240",
+    "cases.csv": "b5d6d6c39c27f18afc72132624ed54663923124718899f63542427fbe6063906",
+    "cases.md": "f707c04827e745ecc9c879e95a1d737963451a4b85f65c31cc61c0a30f7ace7f",
+    "community_leaders.csv": "9f82f9982a52abd6bebf269394996bca90a1832984c676b496b60bb374f52c36",
+    "key_players.csv": "16ae78e9ab25245159c81fae400972ef3da3fbd7b9d91888679e4da6f80e9c24",
+    "removal_curves.csv": "bc91f50485c256d35babb59249cc2dbb0ca37fef1a777440dafe1030fae6d9df",
+    "removal_curves.png": "3f57519b11ee37c9652871794fb3d867e85c1ce213b783de26850d85ea449096",
+    "removal_random_runs.csv": "b559b56f4e5b536011d60b708fc9cabaddb573cbe977eecb65b72137f9518fa6",
+    "removal_ranking.csv": "b399a8920359531d2461bb0536d6c918b3f436c0e271ad9880d9cc1cef3151e0",
+    "removal_tie_check.csv": "43019abf3a2ce086d3b82b65fea7439fb469120d50412b6f642f07642a1a855e",
+    "role_facts.csv": "35f9c9ded80904b6f8ea23df6dc1f2f0410d6e2a0a14c898a5c5cae35f06f7e2",
+    "role_overlap.csv": "a163aaad37590450c0f466bf4f2d4e3df2a9baa461b1205a1965f9024e6f81bc",
+    "role_scatter.png": "856acdc6a52d2e5a21894f451f7d33c34770ca7bff60e3c97bd99e7d809ad2ff",
+    "role_scatter_c0.png": "faf0aca914502423ae67110e8d58bcf7ce6e0d40dbd62fe805929088319b2484",
+    "role_scatter_c10.png": "bcc84a64156aea06f5dcdbc0302183625a57cf696fcdfddb3f012a0007d311c3",
+    "role_summary.csv": "a3e534edda36c72101df40587207c21fc2d41e8b0ffb9e59a27892d4ba355303",
+    "top_lists.csv": "4633e2b713dfcf0c7ca35b4fb83225781ba610cb5439e548c1aefbd66bda2238",
+    "toy_example.csv": "bd2634e97118f6a979b0994a3dec5c9690369c5e7678b48adf27dcf01d22d138",
+    "toy_example.png": "fa6ab09b98f30f63951498f3b65206a7ec0caf420b335e8f97945a0d6e361e76"
+  }
+}

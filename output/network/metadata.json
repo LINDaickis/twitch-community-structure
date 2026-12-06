@@ -1,0 +1,86 @@
+{
+  "input_file": "100k_a.csv",
+  "input_bytes": 114131306,
+  "input_sha256": "11d3bdb49683f651eb6b0ba806bf317db68646efc0c7de2d02d750201fd8ef69",
+  "config": {
+    "seed": 20261130,
+    "min_selection_viewers": 50,
+    "min_shared": 5,
+    "alpha": 0.01,
+    "transition_max_rounds": 3,
+    "overlap_max_rounds": 3,
+    "sensitivity_max_rounds": [
+      1,
+      2,
+      3
+    ],
+    "block_size": 256
+  },
+  "cleaning": {
+    "invalid_column_count": 0,
+    "missing_fields": 0,
+    "invalid_types": 0,
+    "negative_times": 0,
+    "reversed_times": 0,
+    "duplicates_removed": 0,
+    "zero_duration_raw_retained": 0,
+    "raw_rows": 3051733,
+    "clean_rows": 3051733,
+    "zero_duration_clean": 0,
+    "raw_viewers": 100000,
+    "raw_channels": 162625,
+    "clean_viewers": 100000,
+    "clean_channels": 162625
+  },
+  "flow": {
+    "singleton_ticks": 8936252,
+    "empty_ticks": 436538398,
+    "multi_ticks": 282529,
+    "eligible_events_all_channels": 509854,
+    "retained_events": 232107,
+    "retained_direct_events": 228006,
+    "retained_overlap_events": 4101
+  },
+  "selection_viewers": 50000,
+  "evaluation_viewers": 50000,
+  "candidate_streamers": 2111,
+  "viewer_streamer_pairs": 845101,
+  "possible_pairs": 2227105,
+  "pairs_shared_at_least_min": 209024,
+  "network_summary": [
+    {
+      "graph": "G1",
+      "nodes": 2111,
+      "edges": 69545,
+      "density": 0.03122663727125573,
+      "components": 4,
+      "component_mode": "undirected",
+      "isolates": 3,
+      "largest_component_nodes": 2108,
+      "largest_component_fraction": 0.9985788725722407,
+      "mean_degree": 65.88820464234959,
+      "largest_component_mean_unweighted_path": 2.7528537296388924
+    },
+    {
+      "graph": "G2",
+      "nodes": 2111,
+      "edges": 99848,
+      "density": 0.02241654524595832,
+      "components": 1,
+      "component_mode": "weak",
+      "isolates": 0,
+      "largest_component_nodes": 2111,
+      "largest_component_fraction": 1.0,
+      "mean_degree": 94.5978209379441,
+      "largest_component_mean_unweighted_path": null
+    }
+  ],
+  "versions": {
+    "python": "3.13.12 (tags/v3.13.12:1cbe481, Feb  3 2026, 18:22:25) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "igraph": "1.0.0",
+    "matplotlib": "3.11.2"
+  },
+  "elapsed_seconds": 42.54723882675171
+}

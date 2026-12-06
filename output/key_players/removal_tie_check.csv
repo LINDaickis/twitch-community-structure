@@ -1,0 +1,9 @@
+strategy,removed_percent,removed_nodes,tied_at_cutoff,tied_slots,draws,lcc_reported,lcc_min,lcc_max,newly_detached_reported,newly_detached_min,newly_detached_max,share_equal_reported,overlap_with_other_list
+degree,5,106,3,3,1,2000,2000,2000,2,2,2,1.000000,59
+degree,10,211,7,6,300,1894,1894,1894,3,3,3,1.000000,108
+degree,15,317,11,1,300,1788,1777,1788,3,3,14,0.903333,168
+degree,20,422,13,9,300,1671,1671,1671,15,15,15,1.000000,227
+betweenness,5,106,1,1,1,1989,1989,1989,13,13,13,1.000000,59
+betweenness,10,211,1,1,1,1869,1869,1869,28,28,28,1.000000,108
+betweenness,15,317,1,1,1,1760,1760,1760,31,31,31,1.000000,168
+betweenness,20,422,1,1,1,1647,1647,1647,39,39,39,1.000000,227

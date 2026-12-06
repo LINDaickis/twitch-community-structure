@@ -1,0 +1,80 @@
+{
+  "budget": 20,
+  "channels": 2111,
+  "denominator": 46748,
+  "strategies": {
+    "popularity": {
+      "covered": 23638,
+      "coverage_rate": 0.5056473004192693,
+      "average_loss": 470.9,
+      "worst_loss": 1541,
+      "worst_channel": "riotgames",
+      "worst_remaining": 22097
+    },
+    "greedy": {
+      "covered": 27518,
+      "coverage_rate": 0.588645503550954,
+      "average_loss": 717.85,
+      "worst_loss": 2129,
+      "worst_channel": "ninja",
+      "worst_remaining": 25389
+    }
+  },
+  "first_divergence": {
+    "step": 2,
+    "candidates": [
+      {
+        "channel": "tfue",
+        "total": 7131,
+        "increment": 2655
+      },
+      {
+        "channel": "shroud",
+        "total": 5448,
+        "increment": 3825
+      }
+    ]
+  },
+  "difference_viewers": 3880,
+  "difference_worst_remaining": 3292,
+  "community_cards": [
+    {
+      "community": 0,
+      "channels": 319,
+      "density": 0.122296,
+      "core": "koil",
+      "core_strength": 17.815709,
+      "bridge": "shroud",
+      "bridge_events": 5594,
+      "bridge_share": 0.727344,
+      "bridge_viewers": 3688
+    },
+    {
+      "community": 10,
+      "channels": 82,
+      "density": 0.340259,
+      "core": "dogdog",
+      "core_strength": 9.841811,
+      "bridge": "playhearthstone",
+      "bridge_events": 967,
+      "bridge_share": 0.72272,
+      "bridge_viewers": 719
+    }
+  ],
+  "transition_events": 232107,
+  "cross_events": 82017,
+  "selection_concentration": {
+    "popularity": {
+      "communities": 6,
+      "largest_community": 3,
+      "largest_count": 10,
+      "largest_share": 0.5
+    },
+    "greedy": {
+      "communities": 13,
+      "largest_community": 2,
+      "largest_count": 3,
+      "largest_share": 0.15
+    }
+  }
+}

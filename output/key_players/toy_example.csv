@@ -1,0 +1,12 @@
+node,ring,role,internal_strength,cross_switches,total_switches,cross_share
+A1,甲,core,1.24,0,3,0.00
+A2,甲,,0.56,0,0,
+A3,甲,,0.50,0,0,
+A4,甲,,0.35,1,1,1.00
+A5,甲,bridge,0.25,7,10,0.70
+A6,甲,,0.50,0,0,
+B1,乙,core,0.88,0,3,0.00
+B2,乙,,0.38,0,0,
+B3,乙,,0.45,0,0,
+B4,乙,,0.31,1,1,1.00
+B5,乙,bridge,0.14,7,10,0.70
