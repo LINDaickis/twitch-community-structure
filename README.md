@@ -1,6 +1,6 @@
 # Twitch Communities: Finding Structure in Unlabeled Viewer Behaviour
 
-**[Interactive dashboard](https://twitch-community-structure.app.workbuddy.host/?sharecode=NZWHMAQ6ZJ)** — opens in English by default; the full analysis is in this repository.
+**[Interactive dashboard](https://twitch-community-structure.app.workbuddy.host/?sharecode=NZWHMAQ6ZJ)** — the full analysis is in this repository.
 
 [中文版见下方](#中文版)
 
