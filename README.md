@@ -1,5 +1,7 @@
 # Twitch Communities: Finding Structure in Unlabeled Viewer Behaviour
 
+**[Interactive dashboard](https://twitch-community-structure.app.workbuddy.host/?sharecode=NZWHMAQ6ZJ)** — opens in English by default; the full analysis is in this repository.
+
 [中文版见下方](#中文版)
 
 From 3,051,733 chat-room observations in the public LiveRec Twitch 100K dataset, this project rebuilds how viewers move between channels and asks a question with no labels in the data:
@@ -83,6 +85,8 @@ Source data: [LiveRec Twitch 100K](https://github.com/JRappaz/liverec#datasets),
 <a id="中文版"></a>
 
 # Twitch 社区结构：从无标签的观众行为里找结构
+
+**[交互式看板](https://twitch-community-structure.app.workbuddy.host/?sharecode=NZWHMAQ6ZJ&lang=zh)** — 完整分析见本仓库。
 
 基于公开数据集 LiveRec Twitch 100K 的 3,051,733 条聊天室观测记录，重建观众在频道之间的流动，回答一个数据里没有标签的问题：
 
